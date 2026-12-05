@@ -1,79 +1,65 @@
 # Amir
 ## Bitcoin & On-Chain Research Analyst
 
-**Bitcoin Network Research | On-Chain Investigation | Blockchain Security | Analytical Reporting**
+**Bitcoin Network Research | On-Chain Intelligence | Transaction Analysis | Blockchain Security**
 
-Welcome to my professional research portfolio.
+Independent blockchain researcher focused on Bitcoin network activity, transaction investigations, address-level analysis, and evidence-based analytical reporting.
 
-I am an independent blockchain researcher focused on Bitcoin network activity, on-chain transaction investigations, address-level analysis, and blockchain security research.
+I use programming and analytical tools to extract, organize, review, and compile blockchain data into structured research reports.
 
-My work combines technical investigation with programming-assisted data extraction and analytical tools to transform blockchain data into structured, evidence-based research reports.
+---
 
-## Research Specializations
+## Research Portfolio
 
-- Bitcoin Network and Node Analysis
+### Bitcoin Network Research
+Technical research covering Bitcoin network architecture, transaction structures, UTXOs, blocks, and network activity.
+
+[Explore Bitcoin Network Analysis](research/bitcoin-network-analysis.md)
+
+### Bitcoin Spot-Flow Analysis
+A demonstration report framework for investigating significant Bitcoin transfers, wallet activity, transaction context, and potential spot-flow signals.
+
+[Explore Spot-Flow Sample Report](sample-reports/bitcoin-spot-flow-sample.md)
+
+### Historical Transaction Case Study
+A public-data investigation of a reported 500 BTC transfer associated with Galaxy Digital, including transaction structure, output analysis, evidence classification, and research limitations.
+
+[Explore 500 BTC Transaction Case Study](research/case-study-galaxy-500-btc-transfer.md)
+
+### Research Methodology
+My approach to data collection, transaction investigation, evidence assessment, analytical interpretation, and professional reporting.
+
+[Explore Research Methodology](methodology/research-methodology.md)
+
+---
+
+## Core Research Areas
+
+- Bitcoin Node and Network Analysis
 - On-Chain Transaction Investigation
-- Blockchain Address Analysis
-- Wallet Activity and Transaction Flow Research
+- Address and Wallet Activity Research
+- Bitcoin Transaction Flow Analysis
 - Blockchain Vulnerability Research
 - Technical Risk Assessment
-- Identification of Unusual Transaction Patterns
-- Evidence-Based Analytical Reporting
+- Evidence-Based Reporting
 
-## Research Capabilities
+## Reporting Standards
 
-### 1. Bitcoin Network Analysis
-Technical examination of Bitcoin nodes, network activity, and relevant operational signals.
+My research emphasizes:
 
-### 2. On-Chain Investigation
-Investigation of blockchain transactions and addresses, including transaction context, activity patterns, and relevant relationships.
+- Verifiable source data
+- Traceable transaction references
+- Evidence-based conclusions
+- Clear separation of facts and interpretations
+- Explicit confidence assessments
+- Transparent limitations and uncertainty
 
-### 3. Blockchain Security Research
-Technical investigation of potential vulnerabilities and weaknesses in blockchain systems and smart contract environments.
+## Professional Objective
 
-### 4. Programming-Assisted Research
-Using programming and analytical tools to extract, organize, review, and compile technical data into professional research reports.
-
-## Bitcoin Spot-Flow Research Focus
-
-My research interests include:
-
-- Significant Bitcoin spot transfers
-- Wallet activity associated with notable transactions
-- Transaction context and movement patterns
-- Relevant on-chain signals
-- Structured daily analytical reporting
-
-## Research and Reporting Standards
-
-My analytical approach emphasizes:
-
-- Clearly defined research objectives
-- Relevant data sources
-- Structured investigation methodology
-- Evidence-supported observations
-- Distinction between confirmed facts and hypotheses
-- Confidence assessment
-- Transparent research limitations
-- Clear analytical conclusions
-
-## Portfolio Structure
-
-Research materials and analytical samples will be organized in the following sections:
-
-- `research/` — Technical research and investigations
-- `sample-reports/` — Demonstration analytical reports
-- `methodology/` — Research methods and reporting standards
-- `profile/` — Professional background and research focus
-
-## Professional Approach
-
-I value technical accuracy, independent investigation, analytical discipline, confidentiality, and clear communication.
-
-My objective is to deliver reliable blockchain research and professional analytical reports.
+To deliver accurate, structured, and reliable Bitcoin and blockchain intelligence through independent research and professional analytical reporting.
 
 ---
 
 **Researcher:** Amir  
-**Focus:** Bitcoin & On-Chain Research  
-**Portfolio:** Bitcoin-Onchain-Research
+**Specialization:** Bitcoin & On-Chain Research  
+**GitHub:** [amir-blockchain](https://github.com/amir-blockchain)
